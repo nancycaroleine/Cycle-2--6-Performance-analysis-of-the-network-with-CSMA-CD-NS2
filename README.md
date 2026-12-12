@@ -1,7 +1,9 @@
 # Cycle-2  6 PERFORMANCE ANALYSIS OF THE NETWORK WITH CSMA/CD -NS2
 PERFORMANCE ANALYSIS OF THE NETWORK WITH CSMA/CD
 # NS2 Simulation: CSMA/CD Network Performance
+**Name : Nancy Caroleine P R**
 
+**Reg No : 212223060181**
 ## 🎯 AIM
 To write an NS2 program to observe the performance of the network with Carrier Sense Multiple Access/Collision Detection (CSMA/CD).
 
